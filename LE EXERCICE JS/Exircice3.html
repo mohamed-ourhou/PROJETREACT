@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let inscriptions = [
+            { id: 10, nom: 'Rami', filiere: 'DEV' },
+            { id: 11, nom: 'Kamali', filiere: 'DEV' },
+            { id: 12, nom: 'Fahmi', filiere: 'DEV' },
+            { id: 13, nom: 'Chaouki', filiere: 'DEV' }
+        ];
+
+        function pureAppendInscription(id, nom, filiere) {
+            return [...inscriptions, { id: id, nom: nom, filiere: filiere }]
+        }
+        let appendInscriptions = pureAppendInscription(20, 'zouhir', 'devowfs')
+        console.log(appendInscriptions)
+        console.log(inscriptions) 
+    </script>
+</body>
+
+</html>
